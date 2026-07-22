@@ -1,0 +1,36 @@
+package com.pctb.webapp.dto.response;
+
+import lombok.*;
+import lombok.experimental.FieldDefaults;
+
+@Getter
+@Setter
+@Builder
+@NoArgsConstructor
+@AllArgsConstructor
+@FieldDefaults(level = AccessLevel.PRIVATE)
+public class DocumentUploadResponse {
+    String documentId;
+
+    String fileName;
+
+    String fileExtension;
+
+    String mimeType;
+
+    Long fileSize;
+
+    String storageUrl;
+
+    String folderId;
+
+    String viewUrl;
+
+    String downloadUrl;
+
+    String status;
+
+    String uploadedAt;
+
+    String timeSinceUpload;
+}

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  /* Premium Primary Palette */
+  --color-primary: #ff5c00; /* Màu cam chủ đạo */
+  --color-primary-container: #fff5f0;
+  
+  /* Bề mặt (Surfaces) */
+  --color-surface: #ffffff;
+  --color-surface-container-low: #f9f9fb;
+  --color-surface-container-high: #f5f5f7;
+  --color-on-surface: #1d1d1f; /* Text chính */
+}
+
+/* Ghi đè CSS Modules & Component Global */
+.premium-glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(24px) saturate(180%);
+  -webkit-backdrop-filter: blur(24px) saturate(180%);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Ghi đè Modal của Ant Design để đẹp như Apple */
+.modern-glass-modal .ant-modal-content {
+  border-radius: 28px !important;
+  padding: 32px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15) !important;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  overflow: hidden; /* Dùng cho GroupDetail modal */
+}
+.modern-glass-modal.p-0 .ant-modal-content {
+  padding: 0 !important; /* Dùng riêng cho upload modal */
+}
+.modern-glass-modal .ant-modal-close {
+  top: 16px;
+  right: 16px;
+}
+
+/* Ghi đè Pagination */
+.custom-modern-pagination .ant-pagination-item {
+  border-radius: 8px !important;
+  border: none !important;
+  background: #f5f5f7;
+  font-weight: 600;
+}
+.custom-modern-pagination .ant-pagination-item-active {
+  background: var(--color-primary) !important;
+}
+.custom-modern-pagination .ant-pagination-item-active a {
+  color: white !important;
+}
+.custom-modern-pagination .ant-pagination-prev .ant-pagination-item-link,
+.custom-modern-pagination .ant-pagination-next .ant-pagination-item-link {
+  border-radius: 8px !important;
+  border: none !important;
+  background: #f5f5f7;
+}
+
+/* Utilities cho Hide Scrollbar */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* AI Markdown Rendering */
+.ai-markdown p { margin-bottom: 0.75em; }
+.ai-markdown p:last-child { margin-bottom: 0; }
+.ai-markdown ul { list-style-type: disc; padding-left: 1.5em; margin-bottom: 0.75em; }
+.ai-markdown ol { list-style-type: decimal; padding-left: 1.5em; margin-bottom: 0.75em; }
+.ai-markdown li { margin-bottom: 0.25em; }
+.ai-markdown strong { font-weight: 700; color: #111; }
+.ai-markdown em { font-style: italic; }
+.ai-markdown code { background: rgba(0,0,0,0.06); padding: 0.2em 0.4em; border-radius: 4px; font-size: 0.85em; font-family: monospace; color: #ff5c00; }
+.ai-markdown pre { background: #f5f5f7; padding: 1em; border-radius: 12px; overflow-x: auto; margin-top: 0.75em; margin-bottom: 0.75em; border: 1px solid rgba(0,0,0,0.05); }
+.ai-markdown pre code { background: transparent; color: #333; padding: 0; font-size: 0.85em; }
+.ai-markdown blockquote { border-left: 3px solid #ff5c00; padding-left: 1em; color: rgba(0,0,0,0.6); font-style: italic; margin-bottom: 0.75em; }
+.ai-markdown h1, .ai-markdown h2, .ai-markdown h3 { font-weight: 700; margin-top: 1em; margin-bottom: 0.5em; color: #000; }
+.ai-markdown h1 { font-size: 1.25em; }
+.ai-markdown h2 { font-size: 1.15em; }
+.ai-markdown h3 { font-size: 1.05em; }
+.ai-markdown a { color: #ff5c00; text-decoration: underline; }
